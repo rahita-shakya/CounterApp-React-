@@ -1,0 +1,52 @@
+/* Center everything */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh; 
+  background-color: #f8f9fa;
+  font-family: Arial, sans-serif;
+  margin-left: 35vh;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 2.5rem;
+  margin: 15px 0;
+  color: #007bff;
+}
+
+/* Button styles */
+.buttons button {
+  margin: 8px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buttons button:hover {
+  opacity: 0.8;
+}
+
+.buttons button:nth-child(1) {
+  background-color: #28a745; /* Green for increase */
+  color: white;
+}
+
+.buttons button:nth-child(2) {
+  background-color: #dc3545; /* Red for decrease */
+  color: white;
+}
+
+.buttons button:nth-child(3) {
+  background-color: #6c757d; /* Gray for reset */
+  color: white;
+}
